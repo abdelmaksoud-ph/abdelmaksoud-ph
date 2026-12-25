@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Mostafa S. Abd El-Maksoud</title>
+  <desc id="desc">Pharmaceutical Inspector at the Egyptian Drug Authority — Drug Discovery, Structural Bioinformatics, and Open Data</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06182e">
+        <animate attributeName="stop-color" values="#06182e;#0a2a44;#06182e" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="52%" stop-color="#0b3b4f">
+        <animate attributeName="stop-color" values="#0b3b4f;#0e5566;#0b3b4f" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0f766e">
+        <animate attributeName="stop-color" values="#0f766e;#14919b;#0f766e" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14919b"/>
+      <stop offset="50%" stop-color="#e7c65a"/>
+      <stop offset="100%" stop-color="#14919b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+    <path id="orbit1" d="M -92,0 A 92,34 0 1,1 92,0 A 92,34 0 1,1 -92,0"/>
+    <path id="orbit2" d="M -92,0 A 92,34 0 1,1 92,0 A 92,34 0 1,1 -92,0"/>
+    <path id="orbit3" d="M -92,0 A 92,34 0 1,1 92,0 A 92,34 0 1,1 -92,0"/>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#dots)"/>
+  <ellipse cx="180" cy="70" rx="300" ry="170" fill="url(#glow)"/>
+  <ellipse cx="1040" cy="285" rx="320" ry="180" fill="url(#glow)"/>
+
+  <!-- flowing waves -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40 292 C 180 238, 330 330, 560 286 S 940 238, 1240 300" stroke="#2dd4bf" stroke-width="2" opacity="0.35" stroke-dasharray="10 14">
+      <animate attributeName="stroke-dashoffset" values="0;-240" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-40 318 C 210 272, 380 348, 620 308 S 980 268, 1240 326" stroke="#e7c65a" stroke-width="1.6" opacity="0.28" stroke-dasharray="4 12">
+      <animate attributeName="stroke-dashoffset" values="0;160" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-40 44 C 220 92, 420 8, 660 48 S 1010 92, 1240 36" stroke="#ffffff" stroke-width="1.4" opacity="0.16" stroke-dasharray="3 12">
+      <animate attributeName="stroke-dashoffset" values="0;-180" dur="14s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- atom, left -->
+  <g transform="translate(150 168)" opacity="0.92">
+    <circle r="17" fill="#e7c65a">
+      <animate attributeName="r" values="15;18;15" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="#fff7d6"/>
+    <g fill="none" stroke="#7dd3d8" stroke-width="1.8" opacity="0.75">
+      <ellipse rx="92" ry="34"/>
+      <ellipse rx="92" ry="34" transform="rotate(60)"/>
+      <ellipse rx="92" ry="34" transform="rotate(120)"/>
+    </g>
+    <circle r="6" fill="#2dd4bf">
+      <animateMotion dur="5s" repeatCount="indefinite"><mpath href="#orbit1"/></animateMotion>
+    </circle>
+    <g transform="rotate(60)">
+      <circle r="5.5" fill="#ffffff">
+        <animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#orbit2"/></animateMotion>
+      </circle>
+    </g>
+    <g transform="rotate(120)">
+      <circle r="5" fill="#e7c65a">
+        <animateMotion dur="7.5s" repeatCount="indefinite"><mpath href="#orbit3"/></animateMotion>
+      </circle>
+    </g>
+  </g>
+
+  <!-- molecule network, right -->
+  <g stroke="#8be9e2" stroke-width="2.4" opacity="0.9">
+    <path d="M1018 92 L1082 140 L1058 214 L982 196 L962 124 Z" fill="none"/>
+    <path d="M1018 92 L1058 214 M1082 140 L982 196" fill="none" opacity="0.55"/>
+    <path d="M1082 140 L1142 104 M1058 214 L1118 252 M962 124 L908 88" fill="none"/>
+  </g>
+  <g>
+    <circle cx="1018" cy="92" r="17" fill="#14919b" stroke="#d9fffa" stroke-width="2">
+      <animate attributeName="r" values="15;19;15" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1082" cy="140" r="13" fill="#e7c65a" stroke="#fff7d6" stroke-width="2">
+      <animate attributeName="r" values="11;15;11" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1058" cy="214" r="19" fill="#0e4d64" stroke="#8be9e2" stroke-width="2">
+      <animate attributeName="r" values="17;21;17" dur="4s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="982" cy="196" r="12" fill="#2dd4bf" stroke="#d9fffa" stroke-width="2">
+      <animate attributeName="r" values="10;14;10" dur="3.3s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="962" cy="124" r="10" fill="#ffffff" opacity="0.92">
+      <animate attributeName="r" values="8;12;8" dur="2.8s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1142" cy="104" r="9" fill="#2dd4bf"/>
+    <circle cx="1118" cy="252" r="10" fill="#e7c65a"/>
+    <circle cx="908" cy="88" r="8" fill="#ffffff" opacity="0.85"/>
+    <text x="1018" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff">N</text>
+    <text x="1058" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffffff">O</text>
+  </g>
+
+  <!-- twinkling particles -->
+  <g fill="#ffffff">
+    <circle cx="300" cy="62" r="2.6"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="438" cy="42" r="2"><animate attributeName="opacity" values="0.9;0.15;0.9" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="742" cy="54" r="2.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="872" cy="278" r="2.2"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.9s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="332" cy="282" r="2"><animate attributeName="opacity" values="0.85;0.15;0.85" dur="3.7s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- name and titles -->
+  <g text-anchor="middle" opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="1.4s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 16;0 0" dur="1.4s" fill="freeze"/>
+    <text x="600" y="92" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#8be9e2">PHARMACEUTICAL INSPECTOR · EGYPTIAN DRUG AUTHORITY</text>
+    <text x="600" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#ffffff">Mostafa S. Abd El-Maksoud</text>
+    <rect x="430" y="188" width="340" height="3" rx="1.5" fill="url(#gold)">
+      <animate attributeName="width" values="0;340" dur="1.6s" begin="0.35s" fill="freeze"/>
+      <animate attributeName="x" values="600;430" dur="1.6s" begin="0.35s" fill="freeze"/>
+    </rect>
+    <text x="600" y="232" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2" fill="#e8f6f5">Drug Discovery · Structural Bioinformatics · Open Data</text>
+    <text x="600" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic" fill="#c9d8e6">Bridging pharmacology and computation for better medicines</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="338" fill="none" stroke="#e7c65a" stroke-opacity="0.35" stroke-width="2"/>
+</svg>
