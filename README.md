@@ -29,7 +29,7 @@ Pharmaceutical Inspector, **Egyptian Drug Authority (EDA)**.
 | Project | Description |
 |---|---|
 | [**EgyptMeds**](https://github.com/abdelmaksoud-ph/EgyptMeds) | Database of medicines marketed in Egypt — prices & active ingredients |
-| [**RxEgypt**](https://github.com/mabdelmaksoud53/RxEgypt) | Automatically updated Egyptian medicines database (AR/EN names, prices) |
+| [**Medicine**](https://github.com/abdelmaksoud-ph/medicine) | Automatically updated Egyptian medicines database (AR/EN names, prices) |
 
 ## 🛠️ Skills & tools
 
@@ -44,7 +44,7 @@ Molecular docking (AutoDock · GNINA) · MD simulations (NAMD · Colab) · virtu
 
 ## 📊 GitHub stats (main account)
 
-![Mostafa's GitHub stats](https://github-readme-stats.vercel.app/api?username=mabdelmaksoud53&show_icons=true&theme=tokyonight&hide_border=true)
+![Mostafa's GitHub stats](https://github-stats-extended.vercel.app/api?username=mabdelmaksoud53&show_icons=true&theme=tokyonight&hide_border=true)
 
 ## 🤝 Connect
 
