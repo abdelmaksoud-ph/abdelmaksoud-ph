@@ -6,7 +6,7 @@
 
 <br />
 
-<a href="https://abdelmaksoud-ph.github.io" title="Website"><img height="46" src="https://img.shields.io/badge/-0B1F3A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>&nbsp;
+<a href="https://abdelmaksoud-ph.github.io" title="Website"><img width="46" height="46" src="https://img.shields.io/badge/-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>&nbsp;
 <a href="https://github.com/mabdelmaksoud53" title="GitHub"><img height="46" src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>&nbsp;
 <a href="https://scholar.google.com/citations?user=sNhCvzQAAAAJ&hl=en&oi=ao" title="Google Scholar"><img height="42" src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="Google Scholar" /></a>&nbsp;
 <a href="https://orcid.org/0000-0002-2805-6300" title="ORCID"><img height="42" src="https://cdn.simpleicons.org/orcid/A6CE39" alt="ORCID" /></a>
@@ -73,7 +73,7 @@ Pharmaceutical Inspector, **Egyptian Drug Authority (EDA)**, and Master's studen
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,r" alt="Python · R" />
-<img height="48" src="https://img.shields.io/badge/-0B1F3A?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" title="Jupyter" />
+<img width="48" height="48" src="https://img.shields.io/badge/-0B1F3A?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" title="Jupyter" />
 <img src="https://skillicons.dev/icons?i=ts,html" alt="TypeScript · HTML5" />
 &nbsp;
 <img height="48" src="https://github.com/biopython/biopython/raw/master/Doc/images/biopython_logo_m.png" alt="Biopython" title="Biopython" />
